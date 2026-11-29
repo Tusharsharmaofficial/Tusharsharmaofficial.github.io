@@ -84,7 +84,7 @@ Contact form for business inquiries, collaborations, and fan messages with direc
 
 ## 🔗 Social Media
 
-- [YouTube](https://youtube.com/@tusharsharmaofficial8721)
+- [YouTube](https://www.youtube.com/@SingerTushar08/)
 - [Instagram](https://www.instagram.com/singer_tushar9558)
 - [Facebook](https://www.facebook.com/share/1CpAx4uTkR/)
 

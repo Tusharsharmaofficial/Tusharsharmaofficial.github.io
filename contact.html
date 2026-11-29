@@ -3,145 +3,317 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tushar Sharma Official</title>
-    <link
-      rel="shortcut icon"
-      href="assets/logo.jpg"
-      type="image/x-icon"
-      class="favicon"
+    <meta
+      name="description"
+      content="Contact Tushar Sharma for live stage performances, event anchoring, voice-over projects, and musical collaborations."
     />
+    <title>Contact — Tushar Sharma Official</title>
+    <link rel="shortcut icon" href="assets/logo.jpg" type="image/x-icon" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
+    <link rel="stylesheet" href="styles/base.css" />
     <link rel="stylesheet" href="styles/contact.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <div class="container">
-          <a href="index.html" class="logo"
-            ><img src="assets/logo.jpg" alt="Tushar Sharma"
-          /></a>
-          <!-- Desktop navigation -->
-          <ul class="page-links">
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-container nav-inner">
+        <a href="index.html" class="brand-link" aria-label="Tushar Sharma home">
+          <img class="brand-mark" src="assets/logo.jpg" alt="Tushar Sharma logo" />
+          <span class="brand-name">Tushar Sharma</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="songs.html">Songs</a></li>
-            <li><a href="#" class="active">Contact</a></li>
+            <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
           </ul>
-          <!-- Hamburger menu button -->
-          <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-            <i class="fas fa-bars"></i>
-          </button>
-        </div>
-      </nav>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="sidebar"
+          aria-expanded="false"
+        >
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
     </header>
 
-    <!-- Overlay -->
-    <div class="overlay" id="overlay"></div>
+    <div class="nav-overlay" id="overlay"></div>
 
-    <!-- Sidebar -->
-    <aside class="sidebar" id="sidebar">
-      <button class="close-btn" id="closeBtn">
-        <i class="fas fa-times"></i>
-      </button>
-      <ul class="page-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="songs.html">Songs</a></li>
-        <li><a href="#" class="active">Contact</a></li>
-      </ul>
+    <aside
+      class="mobile-drawer"
+      id="sidebar"
+      aria-label="Mobile navigation"
+      aria-hidden="true"
+    >
+      <div>
+        <div class="drawer-header">
+          <span class="brand-name">Tushar Sharma</span>
+          <button
+            class="drawer-close"
+            id="closeBtn"
+            type="button"
+            aria-label="Close menu"
+          >
+            <i class="fas fa-times" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <ul class="drawer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="songs.html">Songs</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </div>
+
+      <p class="drawer-footer">
+        Vocals, stage anchoring, covers, and original singles.
+      </p>
     </aside>
 
-    <main>
-      <div class="contact-title">
-        <h1>CONTACT</h1>
-      </div>
-      <div class="main-content">
-        <div class="top-text">
-          <h2>Get in Touch</h2>
+    <main id="mainContent">
+      <section class="page-intro">
+        <div class="site-container">
+          <h1 class="page-title">Bookings &amp; Inquiries</h1>
+          <p class="page-lead">
+            Reach out for live singing performances, event anchoring,
+            voice-over work, or studio collaborations.
+          </p>
         </div>
-        <div>
-          <form action="https://formspree.io/f/mnnezgrg" method="post" class="form-class">
-            <div class="contact-form">
-              <div class="name-box form-item">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" placeholder="Name" />
+      </section>
+
+      <section class="contact-section" aria-label="Contact details and form">
+        <div class="site-container contact-grid">
+          <aside class="booking-desk">
+            <div class="desk-block">
+              <h2 class="desk-heading">Direct email</h2>
+              <p class="desk-email" id="directEmail">
+                tusharsharma812003@gmail.com
+              </p>
+              <div class="desk-email-actions">
+                <a
+                  href="mailto:tusharsharma812003@gmail.com"
+                  class="btn btn-secondary btn-compact"
+                >
+                  Open mail app
+                </a>
+                <button
+                  type="button"
+                  id="copyEmailBtn"
+                  class="btn btn-secondary btn-compact"
+                >
+                  Copy email
+                </button>
               </div>
-              <div class="email-box form-item">
-                <label for="email">Email</label>
-                <input
-                  type="email"
-                  name="email"
-                  id="email"
-                  placeholder="Email"
-                />
+              <p id="copyStatus" class="copy-status" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="desk-block">
+              <h2 class="desk-heading">Available for</h2>
+              <ul class="booking-types">
+                <li>Live singing sets for college fests &amp; cultural nights</li>
+                <li>Stage anchoring, hosting &amp; event presentation</li>
+                <li>Acoustic covers, original releases &amp; studio features</li>
+                <li>Voice-over narration &amp; creative media projects</li>
+              </ul>
+            </div>
+
+            <div class="desk-block">
+              <h2 class="desk-heading">Social channels</h2>
+              <div class="desk-socials">
+                <a
+                  href="https://www.youtube.com/@SingerTushar08/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  YouTube
+                </a>
+                <a
+                  href="https://www.instagram.com/singer_tushar9558?igsh=cjIwYmxzcHpjZ3Fi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Instagram
+                </a>
+                <a
+                  href="https://www.facebook.com/share/1CpAx4uTkR/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Facebook
+                </a>
               </div>
-              <div class="subject-box form-item">
+            </div>
+          </aside>
+
+          <div class="form-panel">
+            <h2 class="form-heading">Send a message</h2>
+            <p class="form-subtext">
+              Choose an inquiry topic to fill the subject, or write your own
+              details below.
+            </p>
+
+            <div class="topic-chips" role="group" aria-label="Quick inquiry topics">
+              <button
+                type="button"
+                class="topic-chip"
+                data-inquiry-topic="Live Singing Performance Booking"
+              >
+                Live performance
+              </button>
+              <button
+                type="button"
+                class="topic-chip"
+                data-inquiry-topic="Stage Anchoring & Event Hosting"
+              >
+                Anchoring &amp; hosting
+              </button>
+              <button
+                type="button"
+                class="topic-chip"
+                data-inquiry-topic="Voice-Over & Studio Collaboration"
+              >
+                Voice-over
+              </button>
+              <button
+                type="button"
+                class="topic-chip"
+                data-inquiry-topic="Song Collaboration / General Inquiry"
+              >
+                Music collaboration
+              </button>
+            </div>
+
+            <form
+              id="contactForm"
+              action="https://formspree.io/f/mnnezgrg"
+              method="post"
+              novalidate
+            >
+              <div class="form-row-two">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="field">
                 <label for="subject">Subject</label>
                 <input
                   type="text"
                   id="subject"
                   name="subject"
-                  placeholder="Subject"
+                  placeholder="Event date, venue, or collaboration topic"
+                  required
                 />
               </div>
-              <div class="message-box form-item">
+
+              <div class="field">
                 <label for="message">Message</label>
                 <textarea
-                  name="message"
                   id="message"
-                  placeholder="Message"
+                  name="message"
+                  rows="5"
+                  placeholder="Share your event details, location, or project idea..."
+                  required
                 ></textarea>
               </div>
-            </div>
-            <button type="submit" class="submit-btn">SUBMIT</button>
-          </form>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary submit-btn">
+                  Send message
+                </button>
+              </div>
+
+              <p
+                id="formFeedback"
+                class="form-feedback"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
         </div>
-        <div class="email-id">
-          <h2>Contact : tusharsharma812003@gmail.com</h2>
-        </div>
-      </div>
+      </section>
     </main>
 
-    <footer>
-      <div class="copyright-text">
-        <p>
-          Tushar Sharma Official &copy; 2025 | Website by
+    <footer class="site-footer">
+      <div class="site-container footer-inner">
+        <div class="footer-meta">
+          <p class="footer-brand">Tushar Sharma Official &copy; 2026</p>
+          <p class="footer-credit">
+            Website by
+            <a
+              href="https://www.linkedin.com/in/sumit-sharma-8a22062b8/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Sumit Sharma</a
+            >
+          </p>
+        </div>
+
+        <div class="social-links" aria-label="Social media links">
           <a
-            href="https://www.linkedin.com/in/sumit-sharma-8a22062b8/"
-            target="_blank"
-            >Sumit Sharma</a
-          >
-        </p>
-      </div>
-      <div>
-        <div class="social-links">
-          <a
-            href="https://youtube.com/@tusharsharmaofficial8721"
+            href="https://www.youtube.com/@SingerTushar08/"
             class="social-link"
             target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
           >
-            <i class="fab fa-youtube"></i>
+            <i class="fab fa-youtube" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.instagram.com/singer_tushar9558?igsh=cjIwYmxzcHpjZ3Fi"
             class="social-link"
             target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
           >
-            <i class="fab fa-instagram"></i>
+            <i class="fab fa-instagram" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.facebook.com/share/1CpAx4uTkR/"
             class="social-link"
             target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
           >
-            <i class="fab fa-facebook"></i>
+            <i class="fab fa-facebook" aria-hidden="true"></i>
           </a>
         </div>
       </div>
     </footer>
+
+    <script src="scripts/main.js"></script>
   </body>
-  <script src="scripts/contact.js"></script>
 </html>

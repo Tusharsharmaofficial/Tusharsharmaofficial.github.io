@@ -3,125 +3,339 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tushar Sharma Official</title>
-    <link
-      rel="shortcut icon"
-      href="assets/logo.jpg"
-      type="image/x-icon"
-      class="favicon"
+    <meta
+      name="description"
+      content="Official website of Tushar Sharma — Indian singer, live stage performer, anchor, and voice-over artist sharing original singles, covers, and stage moments."
     />
+    <title>Tushar Sharma Official</title>
+    <link rel="shortcut icon" href="assets/logo.jpg" type="image/x-icon" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
+    <link rel="stylesheet" href="styles/base.css" />
     <link rel="stylesheet" href="styles/home.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <div class="container">
-          <a href="#" class="logo"
-            ><img src="assets/logo.jpg" alt="Tushar Sharma"
-          /></a>
-          <!-- Desktop navigation -->
-          <ul class="page-links">
-            <li><a href="#" class="active">Home</a></li>
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-container nav-inner">
+        <a href="index.html" class="brand-link" aria-label="Tushar Sharma home">
+          <img class="brand-mark" src="assets/logo.jpg" alt="Tushar Sharma logo" />
+          <span class="brand-name">Tushar Sharma</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="active" aria-current="page">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="songs.html">Songs</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
-          <!-- Hamburger menu button -->
-          <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-            <i class="fas fa-bars"></i>
-          </button>
-        </div>
-      </nav>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="sidebar"
+          aria-expanded="false"
+        >
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
     </header>
 
-    <!-- Overlay -->
-    <div class="overlay" id="overlay"></div>
+    <div class="nav-overlay" id="overlay"></div>
 
-    <!-- Sidebar -->
-    <aside class="sidebar" id="sidebar">
-      <button class="close-btn" id="closeBtn">
-        <i class="fas fa-times"></i>
-      </button>
-      <ul class="page-links">
-        <li><a href="#" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="songs.html">Songs</a></li>
-        <li><a href="contact.html" >Contact</a></li>
-      </ul>
+    <aside
+      class="mobile-drawer"
+      id="sidebar"
+      aria-label="Mobile navigation"
+      aria-hidden="true"
+    >
+      <div>
+        <div class="drawer-header">
+          <span class="brand-name">Tushar Sharma</span>
+          <button
+            class="drawer-close"
+            id="closeBtn"
+            type="button"
+            aria-label="Close menu"
+          >
+            <i class="fas fa-times" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <ul class="drawer-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="songs.html">Songs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <p class="drawer-footer">
+        Vocals, stage anchoring, covers, and original singles.
+      </p>
     </aside>
 
-    <main>
-      <div class="main-content">
-        <div class="name-heading">
-          <h1>Tushar Sharma</h1>
+    <main id="mainContent">
+      <section class="hero-stage" aria-label="Introduction">
+        <div class="site-container hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">Tushar Sharma</h1>
+            <p class="hero-lead">
+              Indian vocalist, stage anchor, and voice-over artist bringing
+              soulful covers, original singles, and live auditorium energy to
+              every performance.
+            </p>
+            <div class="hero-actions">
+              <a href="#featured-stage" class="btn btn-primary">
+                <i class="fas fa-play" aria-hidden="true"></i>
+                <span>Listen to releases</span>
+              </a>
+              <a href="contact.html" class="btn btn-secondary">
+                <span>Book for an event</span>
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-proscenium">
+            <div class="proscenium-frame">
+              <img
+                src="assets/backdrop.jpeg"
+                alt="Tushar Sharma singing into a microphone on an auditorium stage bathed in warm spotlight"
+              />
+            </div>
+            <figcaption class="proscenium-caption">
+              On stage — live vocals, anchoring, and acoustic storytelling.
+            </figcaption>
+          </figure>
         </div>
-        <div class="bio">
-          <p>
-            Hello, I'm Tushar Sharma – a singer, anchor, host, voice-over
-            artist, and performer who......
-          </p>
-          <a href="about.html">Read full bio</a>
-        </div>
-      </div>
-      <div class="songs">
-        <h2>Latest Release..</h2>
-        <div class="songs-box">
-          <div class="songs-wrapper">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/6yDAwL6GiUU?si=Y77kk10SN92FXy6G"
-              title="YouTube video player"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
+      </section>
+
+      <section
+        id="featured-stage"
+        class="featured-stage"
+        aria-labelledby="featuredStageHeading"
+      >
+        <div class="site-container">
+          <div class="section-header">
+            <div>
+              <h2 id="featuredStageHeading" class="section-title">
+                Featured Stage
+              </h2>
+              <p class="section-subtitle">
+                Switch between Tushar’s latest original release, vocal cover,
+                and live stage appearance.
+              </p>
+            </div>
+            <a href="songs.html" class="text-link">View full repertoire</a>
+          </div>
+
+          <div class="stage-theatre">
+            <div class="theatre-screen">
+              <div class="video-aspect">
+                <iframe
+                  id="featuredStageFrame"
+                  src="https://www.youtube.com/embed/6yDAwL6GiUU?rel=0"
+                  title="Latest Release — Tushar Sharma"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="theatre-bar">
+                <div>
+                  <h3 id="featuredStageTitle" class="theatre-track-title">
+                    Latest Release
+                  </h3>
+                  <p id="featuredStageNote" class="theatre-track-note">
+                    Featured single from Tushar Sharma Official on YouTube.
+                  </p>
+                </div>
+                <a
+                  id="featuredStageLink"
+                  href="https://www.youtube.com/watch?v=6yDAwL6GiUU"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary btn-compact"
+                >
+                  <i class="fab fa-youtube" aria-hidden="true"></i>
+                  <span>Open on YouTube</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="setlist-panel" role="group" aria-label="Featured recordings">
+              <p class="setlist-heading">Select performance</p>
+
+              <button
+                type="button"
+                class="setlist-item is-active"
+                aria-pressed="true"
+                data-video-src="https://www.youtube.com/embed/6yDAwL6GiUU?rel=0"
+                data-video-title="Latest Release"
+                data-video-note="Featured single from Tushar Sharma Official on YouTube."
+                data-video-url="https://www.youtube.com/watch?v=6yDAwL6GiUU"
+              >
+                <span class="eq-bars" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </span>
+                <span class="setlist-meta">
+                  <span class="setlist-name">Latest Release</span>
+                  <span class="setlist-kind">Original single &amp; vocal showcase</span>
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="setlist-item"
+                aria-pressed="false"
+                data-video-src="https://www.youtube.com/embed/6cZsQIdob0o?rel=0"
+                data-video-title="Acoustic Cover Session"
+                data-video-note="Intimate vocal rendition blending melody and lyrical warmth."
+                data-video-url="https://www.youtube.com/watch?v=6cZsQIdob0o"
+              >
+                <span class="eq-bars" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </span>
+                <span class="setlist-meta">
+                  <span class="setlist-name">Acoustic Cover Session</span>
+                  <span class="setlist-kind">Studio cover performance</span>
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="setlist-item"
+                aria-pressed="false"
+                data-video-src="https://www.youtube.com/embed/kb8N7XlQwX4?start=27&amp;rel=0"
+                data-video-title="Live Stage Highlight"
+                data-video-note="Live auditorium performance captured mid-set."
+                data-video-url="https://www.youtube.com/watch?v=kb8N7XlQwX4&amp;t=27s"
+              >
+                <span class="eq-bars" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </span>
+                <span class="setlist-meta">
+                  <span class="setlist-name">Live Stage Highlight</span>
+                  <span class="setlist-kind">Auditorium concert moment</span>
+                </span>
+              </button>
+            </div>
           </div>
         </div>
-      </div>
+      </section>
+
+      <section class="story-diptych" aria-labelledby="storyHeading">
+        <div class="site-container diptych-grid">
+          <div class="diptych-photos">
+            <figure class="stage-photo stage-photo-primary">
+              <img
+                src="assets/IMG-20250908-WA0018.jpg"
+                alt="Tushar Sharma singing under a warm spotlight on stage"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="stage-photo stage-photo-accent">
+              <img
+                src="assets/IMG-20250908-WA0020.jpg"
+                alt="Tushar Sharma performing under emerald concert stage lighting"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+
+          <div class="diptych-copy">
+            <h2 id="storyHeading" class="section-title">
+              Medicine and melodies
+            </h2>
+            <p>
+              Off stage, Tushar Sharma is a medical student; under the stage
+              lights, he commands auditoriums as a singer, anchor, and
+              voice-over artist.
+            </p>
+            <p>
+              Whether delivering an intimate cover on YouTube, releasing an
+              original single, or hosting a cultural evening, every set is built
+              to connect directly with the audience in the room.
+            </p>
+
+            <dl class="craft-list">
+              <div class="craft-row">
+                <dt>Vocals &amp; Singles</dt>
+                <dd>Original tracks and expressive Indian acoustic covers</dd>
+              </div>
+              <div class="craft-row">
+                <dt>Stage &amp; Anchoring</dt>
+                <dd>Live concerts, college fests, and hosted cultural evenings</dd>
+              </div>
+              <div class="craft-row">
+                <dt>Voice-Over</dt>
+                <dd>Warm, resonant narration and studio collaborations</dd>
+              </div>
+            </dl>
+
+            <div class="diptych-actions">
+              <a href="about.html" class="btn btn-secondary">Read full biography</a>
+              <a href="contact.html" class="text-link">Inquire for bookings</a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
-    <footer>
-      <div class="copyright-text">
-        <p>
-          Tushar Sharma Official &copy; 2025 | Website by
+
+    <footer class="site-footer">
+      <div class="site-container footer-inner">
+        <div class="footer-meta">
+          <p class="footer-brand">Tushar Sharma Official &copy; 2026</p>
+          <p class="footer-credit">
+            Website by
+            <a
+              href="https://www.linkedin.com/in/sumit-sharma-8a22062b8/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Sumit Sharma</a
+            >
+          </p>
+        </div>
+
+        <div class="social-links" aria-label="Social media links">
           <a
-            href="https://www.linkedin.com/in/sumit-sharma-8a22062b8/"
-            target="_blank"
-            >Sumit Sharma</a
-          >
-        </p>
-      </div>
-      <div>
-        <div class="social-links">
-          <a
-            href="https://youtube.com/@tusharsharmaofficial8721"
+            href="https://www.youtube.com/@SingerTushar08/"
             class="social-link"
             target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
           >
-            <i class="fab fa-youtube"></i>
+            <i class="fab fa-youtube" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.instagram.com/singer_tushar9558?igsh=cjIwYmxzcHpjZ3Fi"
             class="social-link"
             target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
           >
-            <i class="fab fa-instagram"></i>
+            <i class="fab fa-instagram" aria-hidden="true"></i>
           </a>
           <a
             href="https://www.facebook.com/share/1CpAx4uTkR/"
             class="social-link"
             target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
           >
-            <i class="fab fa-facebook"></i>
+            <i class="fab fa-facebook" aria-hidden="true"></i>
           </a>
         </div>
       </div>
     </footer>
+
+    <script src="scripts/main.js"></script>
   </body>
-  <script src="scripts/home.js"></script>
 </html>

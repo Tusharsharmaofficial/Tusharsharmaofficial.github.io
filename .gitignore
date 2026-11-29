@@ -1,1 +1,25 @@
+# Local scratch / test pages & agent tooling
 a.html
+.agents/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs, caches & local environment
+*.log
+.cache/
+tmp/
+.env
+.env.*
+
+# Dependencies (if local tooling is added)
+node_modules/
