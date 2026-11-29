@@ -2,7 +2,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileDrawer();
   initHomeStageSwitcher();
   initSongsFilter();
-  initStageGalleryLightbox();
   initContactInteractions();
 });
 
@@ -117,60 +116,6 @@ function initSongsFilter() {
         card.hidden = !matches;
       });
     });
-  });
-}
-
-/* =========================================
-   STAGE GALLERY LIGHTBOX
-   ========================================= */
-function initStageGalleryLightbox() {
-  const triggers = document.querySelectorAll("[data-lightbox-src]");
-  const dialog = document.getElementById("stageLightbox");
-  const dialogImg = document.getElementById("lightboxImage");
-  const dialogCaption = document.getElementById("lightboxCaption");
-  const closeDialogBtn = document.getElementById("lightboxClose");
-
-  if (!triggers.length || !dialog || !dialogImg || !closeDialogBtn) return;
-
-  let lastTrigger = null;
-
-  function openLightbox(trigger) {
-    lastTrigger = trigger;
-    dialogImg.src = trigger.dataset.lightboxSrc || "";
-    dialogImg.alt = trigger.dataset.lightboxAlt || "Tushar Sharma live stage photograph";
-    if (dialogCaption) {
-      dialogCaption.textContent = trigger.dataset.lightboxCaption || "";
-    }
-    if (typeof dialog.showModal === "function") {
-      dialog.showModal();
-    } else {
-      dialog.setAttribute("open", "");
-    }
-  }
-
-  function closeLightbox() {
-    if (typeof dialog.close === "function" && dialog.open) {
-      dialog.close();
-    } else {
-      dialog.removeAttribute("open");
-    }
-    if (lastTrigger) {
-      lastTrigger.focus();
-    }
-  }
-
-  triggers.forEach((trigger) => {
-    trigger.addEventListener("click", () => openLightbox(trigger));
-  });
-
-  closeDialogBtn.addEventListener("click", closeLightbox);
-  dialog.addEventListener("click", (event) => {
-    if (event.target === dialog) {
-      closeLightbox();
-    }
-  });
-  dialog.addEventListener("cancel", () => {
-    if (lastTrigger) lastTrigger.focus();
   });
 }
 
